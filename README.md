@@ -1,32 +1,21 @@
-# Orarul Școlii
+# Routes
 
-Aplicație pentru alcătuirea orarului: clase, profesori, constrângeri, laboratoare, apoi PDF.
-Datele se salvează în browser; nu există cont și nici bază de date.
+TanStack Start uses **file-based routing**. Every `.tsx` file in this directory
+defines a route. Do **not** create `src/pages/`, `src/routes/_app/index.tsx`, or
+`app/layout.tsx` — those are Next.js / Remix conventions. The only root layout
+is `src/routes/__root.tsx`.
 
-## Pornire în Visual Studio Code
+## Conventions
 
-1. Instalează [Node.js](https://nodejs.org) (versiunea 22 sau mai nouă).
-2. În Visual Studio Code: **File → Open Folder** și alege acest folder. Nu ai nevoie de extensii.
-3. Deschide **Terminal → New Terminal** și scrie:
+| File                     | URL                                                     |
+| ------------------------ | ------------------------------------------------------- |
+| `index.tsx`              | `/`                                                     |
+| `about.tsx`              | `/about`                                                |
+| `users/index.tsx`        | `/users`                                                |
+| `users/$id.tsx`          | `/users/:id` (dynamic — bare `$`, no curly braces)      |
+| `posts/{-$category}.tsx` | `/posts/:category?` (optional segment)                  |
+| `files/$.tsx`            | `/files/*` (splat — read via `_splat` param, never `*`) |
+| `_layout.tsx`            | layout route (renders children via `<Outlet />`)        |
+| `__root.tsx`             | app shell — wraps every page; preserve `<Outlet />`     |
 
-```sh
-npm install
-npm run dev
-```
-
-4. Deschide în browser adresa afișată în terminal.
-
-Teste: `npm test`
-
-## Unde găsești codul
-
-| Fișier | Ce face |
-| --- | --- |
-| `src/routes/` | Cele cinci pagini: școala, clase, profesori, constrângeri, orar |
-| `src/components/orar/` | Bucățile de interfață folosite de pagini |
-| `src/lib/orar/types.ts` | Forma datelor, materiile și profilurile |
-| `src/lib/orar/store.ts` | Salvarea în browser |
-| `src/lib/orar/solver.ts` | Generatorul de orar |
-| `src/lib/orar/timetable.ts` | Verificarea datelor și construirea orarului |
-| `src/lib/orar/pdf.ts` | Fișierul PDF |
-| `src/styles.css` | Culorile și fonturile |
+`routeTree.gen.ts` is auto-generated. Don't edit it by hand.
