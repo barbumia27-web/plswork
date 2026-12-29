@@ -1,0 +1,216 @@
+{
+  "hash": "92780e25",
+  "configHash": "62e77c46",
+  "lockfileHash": "95f65565",
+  "browserHash": "4b29a551",
+  "optimized": {
+    "@radix-ui/react-alert-dialog": {
+      "src": "../../@radix-ui/react-alert-dialog/dist/index.mjs",
+      "file": "@radix-ui_react-alert-dialog.js",
+      "fileHash": "6ef95ed8",
+      "needsInterop": false
+    },
+    "@radix-ui/react-dialog": {
+      "src": "../../@radix-ui/react-dialog/dist/index.mjs",
+      "file": "@radix-ui_react-dialog.js",
+      "fileHash": "052ada09",
+      "needsInterop": false
+    },
+    "@radix-ui/react-dropdown-menu": {
+      "src": "../../@radix-ui/react-dropdown-menu/dist/index.mjs",
+      "file": "@radix-ui_react-dropdown-menu.js",
+      "fileHash": "c21eb181",
+      "needsInterop": false
+    },
+    "@radix-ui/react-label": {
+      "src": "../../@radix-ui/react-label/dist/index.mjs",
+      "file": "@radix-ui_react-label.js",
+      "fileHash": "97437892",
+      "needsInterop": false
+    },
+    "@radix-ui/react-popover": {
+      "src": "../../@radix-ui/react-popover/dist/index.mjs",
+      "file": "@radix-ui_react-popover.js",
+      "fileHash": "92ad1fa4",
+      "needsInterop": false
+    },
+    "@radix-ui/react-progress": {
+      "src": "../../@radix-ui/react-progress/dist/index.mjs",
+      "file": "@radix-ui_react-progress.js",
+      "fileHash": "84d14873",
+      "needsInterop": false
+    },
+    "@radix-ui/react-select": {
+      "src": "../../@radix-ui/react-select/dist/index.mjs",
+      "file": "@radix-ui_react-select.js",
+      "fileHash": "743dcca2",
+      "needsInterop": false
+    },
+    "@radix-ui/react-slot": {
+      "src": "../../@radix-ui/react-slot/dist/index.mjs",
+      "file": "@radix-ui_react-slot.js",
+      "fileHash": "94e12025",
+      "needsInterop": false
+    },
+    "@radix-ui/react-tabs": {
+      "src": "../../@radix-ui/react-tabs/dist/index.mjs",
+      "file": "@radix-ui_react-tabs.js",
+      "fileHash": "2ce4566e",
+      "needsInterop": false
+    },
+    "@tanstack/react-query": {
+      "src": "../../@tanstack/react-query/build/modern/index.js",
+      "file": "@tanstack_react-query.js",
+      "fileHash": "4c10c8f5",
+      "needsInterop": false
+    },
+    "@tanstack/react-router > @tanstack/react-store": {
+      "src": "../../@tanstack/react-store/dist/index.js",
+      "file": "@tanstack_react-router_n_@tanstack_react-store.js",
+      "fileHash": "6a82ef09",
+      "needsInterop": false
+    },
+    "class-variance-authority": {
+      "src": "../../class-variance-authority/dist/index.mjs",
+      "file": "class-variance-authority.js",
+      "fileHash": "a2d45408",
+      "needsInterop": false
+    },
+    "clsx": {
+      "src": "../../clsx/dist/clsx.mjs",
+      "file": "clsx.js",
+      "fileHash": "d071d1cf",
+      "needsInterop": false
+    },
+    "cmdk": {
+      "src": "../../cmdk/dist/index.mjs",
+      "file": "cmdk.js",
+      "fileHash": "dca55730",
+      "needsInterop": false
+    },
+    "jspdf-autotable": {
+      "src": "../../jspdf-autotable/dist/jspdf.plugin.autotable.mjs",
+      "file": "jspdf-autotable.js",
+      "fileHash": "4e1d201c",
+      "needsInterop": false
+    },
+    "jspdf": {
+      "src": "../../jspdf/dist/jspdf.es.min.js",
+      "file": "jspdf.js",
+      "fileHash": "c53c792b",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "2db98a2f",
+      "needsInterop": false
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "a7cedbd6",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "e7f1a16c",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "2c0ebaa2",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "02ddd8cf",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "721b92f7",
+      "needsInterop": true
+    },
+    "sonner": {
+      "src": "../../sonner/dist/index.mjs",
+      "file": "sonner.js",
+      "fileHash": "0fcc3274",
+      "needsInterop": false
+    },
+    "tailwind-merge": {
+      "src": "../../tailwind-merge/dist/bundle-mjs.mjs",
+      "file": "tailwind-merge.js",
+      "fileHash": "18e2f78e",
+      "needsInterop": false
+    },
+    "zod": {
+      "src": "../../zod/index.js",
+      "file": "zod.js",
+      "fileHash": "2eb7f415",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "aria-hidden-CZvcJhYD": {
+      "file": "aria-hidden-CZvcJhYD.js",
+      "isDynamicEntry": false
+    },
+    "dist-Bh_ZhOhS": {
+      "file": "dist-Bh_ZhOhS.js",
+      "isDynamicEntry": false
+    },
+    "dist-CH3SPy29": {
+      "file": "dist-CH3SPy29.js",
+      "isDynamicEntry": false
+    },
+    "dist-DG4PzOlF": {
+      "file": "dist-DG4PzOlF.js",
+      "isDynamicEntry": false
+    },
+    "dist-DWIUPzer": {
+      "file": "dist-DWIUPzer.js",
+      "isDynamicEntry": false
+    },
+    "dist-Dic5YkbB": {
+      "file": "dist-Dic5YkbB.js",
+      "isDynamicEntry": false
+    },
+    "dist-F8NhVlJV": {
+      "file": "dist-F8NhVlJV.js",
+      "isDynamicEntry": false
+    },
+    "dist-GY1zb1uF": {
+      "file": "dist-GY1zb1uF.js",
+      "isDynamicEntry": false
+    },
+    "dist-dVnREV5q": {
+      "file": "dist-dVnREV5q.js",
+      "isDynamicEntry": false
+    },
+    "html2canvas-DOaOVaJ7": {
+      "file": "html2canvas-DOaOVaJ7.js",
+      "isDynamicEntry": true
+    },
+    "index.es-CHEZn1bY": {
+      "file": "index.es-CHEZn1bY.js",
+      "isDynamicEntry": true
+    },
+    "purify.es-3HLV2OoG": {
+      "file": "purify.es-3HLV2OoG.js",
+      "isDynamicEntry": true
+    },
+    "rolldown-runtime-DC62tzP2": {
+      "file": "rolldown-runtime-DC62tzP2.js",
+      "isDynamicEntry": false
+    },
+    "typeof-KEtdrNHU": {
+      "file": "typeof-KEtdrNHU.js",
+      "isDynamicEntry": false
+    }
+  }
+}
